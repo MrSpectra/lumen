@@ -1,0 +1,19 @@
+[package]
+name = "daemon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+hidapi = "2"
+windows-capture = "1"
+scrap = "0.5"
+tray-icon = "0.19"
+winreg = "0.52"
+wasapi = "0.19"
+rustfft = "6"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+windows = { version = "0.61", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
+
+[profile.release]
+opt-level = 3

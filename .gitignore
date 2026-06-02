@@ -1,0 +1,11 @@
+# Rust
+/daemon/target/
+target/
+
+# Node / Electron
+node_modules/
+dist/
+out/
+
+# Logs
+*.log

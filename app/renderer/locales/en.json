@@ -1,0 +1,68 @@
+{
+  "skip.toContent": "Skip to content",
+  "status.sides": "{n} LED · 3 sides",
+
+  "section.mode": "Mode",
+  "mode.fusion": "Fusion",
+  "mode.fusion.sub": "screen + sound",
+  "mode.ambient": "Ambient",
+  "mode.ambient.sub": "screen only",
+  "mode.music": "Music",
+  "mode.music.sub": "sound only",
+  "mode.solid": "Solid",
+  "mode.solid.sub": "single color",
+  "btn.off": "Turn lamp off",
+
+  "section.palette": "Music palette",
+  "palette.neon": "Neon",
+  "palette.fire": "Fire",
+  "palette.ocean": "Ocean",
+  "palette.aurora": "Aurora",
+  "palette.rainbow": "Rainbow",
+  "palette.aria": "Palette {name}",
+
+  "section.music": "Music tuning",
+  "music.beat": "Beat power",
+  "music.sens": "Sensitivity",
+  "music.wave": "Wave",
+  "music.gamma": "Contrast",
+
+  "section.brightness": "Brightness",
+  "brightness.hint": "minimum = brightness floor at rest",
+  "brightness.overall": "Overall",
+  "brightness.floor": "Minimum",
+
+  "section.geometry": "Strip geometry",
+  "geometry.hint": "sum = 63",
+  "geometry.right": "Right",
+  "geometry.top": "Top",
+  "geometry.left": "Left",
+  "geometry.depth": "Edge %",
+  "geometry.direction": "Side direction",
+  "geometry.directionHint": "if colors run backwards",
+  "geometry.reverseRight": "Reverse \"Right\"",
+  "geometry.reverseTop": "Reverse \"Top\"",
+  "geometry.reverseLeft": "Reverse \"Left\"",
+
+  "section.performance": "Performance & protection",
+  "performance.fps": "Capture FPS",
+  "performance.power": "Power limit",
+
+  "section.solid": "Static color",
+
+  "section.monitor": "Capture monitor",
+  "monitor.item": "Monitor #{n}",
+
+  "autostart.label": "Start with Windows (minimized to tray)",
+
+  "save.saved": "saved",
+
+  "lang.label": "Language",
+
+  "tray.open": "Open settings",
+  "tray.fusion": "Fusion (screen + sound)",
+  "tray.ambient": "Ambient (screen)",
+  "tray.music": "Music (sound)",
+  "tray.off": "Turn lamp off",
+  "tray.quit": "Quit"
+}

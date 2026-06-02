@@ -1,0 +1,68 @@
+{
+  "skip.toContent": "Přejít k obsahu",
+  "status.sides": "{n} LED · 3 strany",
+
+  "section.mode": "Režim",
+  "mode.fusion": "Fusion",
+  "mode.fusion.sub": "obraz + zvuk",
+  "mode.ambient": "Ambient",
+  "mode.ambient.sub": "jen obraz",
+  "mode.music": "Hudba",
+  "mode.music.sub": "jen zvuk",
+  "mode.solid": "Statická",
+  "mode.solid.sub": "jedna barva",
+  "btn.off": "Vypnout lampu",
+
+  "section.palette": "Hudební paleta",
+  "palette.neon": "Neon",
+  "palette.fire": "Oheň",
+  "palette.ocean": "Oceán",
+  "palette.aurora": "Polární záře",
+  "palette.rainbow": "Duha",
+  "palette.aria": "Paleta {name}",
+
+  "section.music": "Nastavení hudby",
+  "music.beat": "Síla rytmu",
+  "music.sens": "Citlivost",
+  "music.wave": "Vlna",
+  "music.gamma": "Kontrast",
+
+  "section.brightness": "Jas",
+  "brightness.hint": "minimum = spodní hranice jasu v klidu",
+  "brightness.overall": "Celkový",
+  "brightness.floor": "Minimum",
+
+  "section.geometry": "Geometrie pásku",
+  "geometry.hint": "součet = 63",
+  "geometry.right": "Vpravo",
+  "geometry.top": "Nahoře",
+  "geometry.left": "Vlevo",
+  "geometry.depth": "Okraj %",
+  "geometry.direction": "Směr stran",
+  "geometry.directionHint": "pokud barvy běží obráceně",
+  "geometry.reverseRight": "Obrátit „Vpravo“",
+  "geometry.reverseTop": "Obrátit „Nahoře“",
+  "geometry.reverseLeft": "Obrátit „Vlevo“",
+
+  "section.performance": "Výkon a ochrana",
+  "performance.fps": "FPS snímání",
+  "performance.power": "Limit výkonu",
+
+  "section.solid": "Statická barva",
+
+  "section.monitor": "Snímaný monitor",
+  "monitor.item": "Monitor č. {n}",
+
+  "autostart.label": "Spouštět se systémem Windows (minimalizováno do lišty)",
+
+  "save.saved": "uloženo",
+
+  "lang.label": "Jazyk",
+
+  "tray.open": "Otevřít nastavení",
+  "tray.fusion": "Fusion (obraz + zvuk)",
+  "tray.ambient": "Ambient (obraz)",
+  "tray.music": "Hudba (zvuk)",
+  "tray.off": "Vypnout lampu",
+  "tray.quit": "Ukončit"
+}

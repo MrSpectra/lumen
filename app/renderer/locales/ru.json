@@ -1,0 +1,68 @@
+{
+  "skip.toContent": "К содержимому",
+  "status.sides": "{n} LED · 3 стороны",
+
+  "section.mode": "Режим",
+  "mode.fusion": "Fusion",
+  "mode.fusion.sub": "экран + звук",
+  "mode.ambient": "Ambient",
+  "mode.ambient.sub": "только экран",
+  "mode.music": "Музыка",
+  "mode.music.sub": "только звук",
+  "mode.solid": "Статика",
+  "mode.solid.sub": "один цвет",
+  "btn.off": "Выключить лампу",
+
+  "section.palette": "Палитра музыки",
+  "palette.neon": "Неон",
+  "palette.fire": "Огонь",
+  "palette.ocean": "Океан",
+  "palette.aurora": "Аврора",
+  "palette.rainbow": "Радуга",
+  "palette.aria": "Палитра {name}",
+
+  "section.music": "Настройка музыки",
+  "music.beat": "Сила бита",
+  "music.sens": "Чувствит.",
+  "music.wave": "Волна",
+  "music.gamma": "Контраст",
+
+  "section.brightness": "Яркость",
+  "brightness.hint": "минимум = пол яркости в покое",
+  "brightness.overall": "Общая",
+  "brightness.floor": "Минимум",
+
+  "section.geometry": "Геометрия ленты",
+  "geometry.hint": "сумма = 63",
+  "geometry.right": "Право",
+  "geometry.top": "Верх",
+  "geometry.left": "Лево",
+  "geometry.depth": "Край %",
+  "geometry.direction": "Направление сторон",
+  "geometry.directionHint": "если цвета идут задом наперёд",
+  "geometry.reverseRight": "Развернуть «Право»",
+  "geometry.reverseTop": "Развернуть «Верх»",
+  "geometry.reverseLeft": "Развернуть «Лево»",
+
+  "section.performance": "Производительность и защита",
+  "performance.fps": "FPS захвата",
+  "performance.power": "Лимит мощн.",
+
+  "section.solid": "Статичный цвет",
+
+  "section.monitor": "Монитор захвата",
+  "monitor.item": "Монитор #{n}",
+
+  "autostart.label": "Запускать с Windows (свёрнуто в трей)",
+
+  "save.saved": "сохранено",
+
+  "lang.label": "Язык",
+
+  "tray.open": "Открыть настройки",
+  "tray.fusion": "Fusion (экран + звук)",
+  "tray.ambient": "Ambient (экран)",
+  "tray.music": "Музыка (звук)",
+  "tray.off": "Выключить лампу",
+  "tray.quit": "Выход"
+}

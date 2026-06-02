@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumen</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main" class="skiplink" data-i18n="skip.toContent">Skip to content</a>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" id="brandMark"></span>
+        <span class="brand-name">LUMEN</span>
+      </div>
+      <div class="topbar-right">
+        <span class="status" id="status"></span>
+        <select class="lang-select" id="langSelect" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="cs">CS</option>
+          <option value="ru">RU</option>
+        </select>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- MODE -->
+      <section class="block">
+        <div class="label" data-i18n="section.mode">Mode</div>
+        <div class="modes" id="modes">
+          <button class="mode" data-mode="fusion"><span data-i18n="mode.fusion">Fusion</span><small data-i18n="mode.fusion.sub">screen + sound</small></button>
+          <button class="mode" data-mode="ambient"><span data-i18n="mode.ambient">Ambient</span><small data-i18n="mode.ambient.sub">screen only</small></button>
+          <button class="mode" data-mode="music"><span data-i18n="mode.music">Music</span><small data-i18n="mode.music.sub">sound only</small></button>
+          <button class="mode" data-mode="solid"><span data-i18n="mode.solid">Solid</span><small data-i18n="mode.solid.sub">single color</small></button>
+        </div>
+        <button class="off" id="offBtn" data-i18n="btn.off">Turn lamp off</button>
+      </section>
+
+      <!-- MUSIC PALETTE -->
+      <section class="block" id="paletteBlock">
+        <div class="label" data-i18n="section.palette">Music palette</div>
+        <div class="palettes" id="palettes"></div>
+      </section>
+
+      <!-- MUSIC: coefficients -->
+      <section class="block" id="musicBlock">
+        <div class="label" data-i18n="section.music">Music tuning</div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="music.beat">Beat power</span>
+          <input type="range" id="m_beat" min="0" max="150" />
+          <span class="slider-val" id="m_beat_v"></span>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="music.sens">Sensitivity</span>
+          <input type="range" id="m_sens" min="50" max="200" />
+          <span class="slider-val" id="m_sens_v"></span>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="music.wave">Wave</span>
+          <input type="range" id="m_wave" min="0" max="150" />
+          <span class="slider-val" id="m_wave_v"></span>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="music.gamma">Contrast</span>
+          <input type="range" id="m_gamma" min="30" max="100" />
+          <span class="slider-val" id="m_gamma_v"></span>
+        </div>
+      </section>
+
+      <!-- BRIGHTNESS -->
+      <section class="block">
+        <div class="label"><span data-i18n="section.brightness">Brightness</span> <span class="hint" data-i18n="brightness.hint">minimum = brightness floor at rest</span></div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="brightness.overall">Overall</span>
+          <input type="range" id="brightness" min="0" max="255" />
+          <span class="slider-val" id="brightness_v"></span>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="brightness.floor">Minimum</span>
+          <input type="range" id="floor" min="0" max="90" />
+          <span class="slider-val" id="floor_v"></span>
+        </div>
+      </section>
+
+      <!-- STRIP GEOMETRY -->
+      <section class="block">
+        <div class="label"><span data-i18n="section.geometry">Strip geometry</span> <span class="hint" data-i18n="geometry.hint">sum = 63</span></div>
+        <div class="strip-preview" id="stripPreview">
+          <div class="strip-seg" data-side="left"></div>
+          <div class="strip-seg" data-side="top"></div>
+          <div class="strip-seg" data-side="right"></div>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="geometry.right">Right</span>
+          <input type="range" id="e_right" min="1" max="40" />
+          <span class="slider-val" id="e_right_v"></span>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="geometry.top">Top</span>
+          <input type="range" id="e_top" min="1" max="50" />
+          <span class="slider-val" id="e_top_v"></span>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="geometry.left">Left</span>
+          <input type="range" id="e_left" min="1" max="40" readonly disabled />
+          <span class="slider-val" id="e_left_v"></span>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="geometry.depth">Edge %</span>
+          <input type="range" id="e_depth" min="5" max="40" />
+          <span class="slider-val" id="e_depth_v"></span>
+        </div>
+        <div class="label" style="margin-top: 10px">
+          <span data-i18n="geometry.direction">Side direction</span> <span class="hint" data-i18n="geometry.directionHint">if colors run backwards</span>
+        </div>
+        <label class="toggle-row"><input type="checkbox" id="rev_right" /><span data-i18n="geometry.reverseRight">Reverse "Right"</span></label>
+        <label class="toggle-row"><input type="checkbox" id="rev_top" /><span data-i18n="geometry.reverseTop">Reverse "Top"</span></label>
+        <label class="toggle-row"><input type="checkbox" id="rev_left" /><span data-i18n="geometry.reverseLeft">Reverse "Left"</span></label>
+      </section>
+
+      <!-- PERFORMANCE & PROTECTION -->
+      <section class="block">
+        <div class="label" data-i18n="section.performance">Performance & protection</div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="performance.fps">Capture FPS</span>
+          <input type="range" id="capture_fps" min="15" max="60" />
+          <span class="slider-val" id="capture_fps_v"></span>
+        </div>
+        <div class="slider-row">
+          <span class="slider-name" data-i18n="performance.power">Power limit</span>
+          <input type="range" id="power_limit" min="40" max="100" />
+          <span class="slider-val" id="power_limit_v"></span>
+        </div>
+      </section>
+
+      <!-- STATIC COLOR -->
+      <section class="block" id="solidBlock">
+        <div class="label" data-i18n="section.solid">Static color</div>
+        <div class="color-row">
+          <input type="color" id="solidColor" />
+          <span class="slider-val" id="solidHex"></span>
+        </div>
+      </section>
+
+      <!-- MONITOR -->
+      <section class="block" id="monitorBlock">
+        <div class="label" data-i18n="section.monitor">Capture monitor</div>
+        <select id="monitor"></select>
+      </section>
+
+      <!-- AUTOSTART -->
+      <section class="block">
+        <label class="toggle-row">
+          <input type="checkbox" id="autostart" />
+          <span data-i18n="autostart.label">Start with Windows (minimized to tray)</span>
+        </label>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span id="saveState"></span>
+    </footer>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>
